@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>दिव्य लोक दर्शन — गोपनीयता नीति | Privacy Policy</title>
+  <style>
+    :root {
+      --primary: #1B6E3E;
+      --primary-dark: #145530;
+      --primary-container: #D2F1DA;
+      --on-primary-container: #062914;
+      --bg: #FAFDF9;
+      --bg-top: #EBF7ED;
+      --surface: #FFFFFF;
+      --surface-low: #F1F9F2;
+      --text: #152018;
+      --muted: #45574A;
+      --outline: #C4DEC9;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Noto Sans Devanagari", "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg) 45%, var(--surface-low) 100%);
+      color: var(--text);
+      line-height: 1.68;
+      min-height: 100vh;
+    }
+    header {
+      background: rgba(255, 255, 255, 0.95);
+      border-bottom: 1px solid var(--outline);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      backdrop-filter: blur(8px);
+    }
+    .header-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 12px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-dot {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #FFFFFF;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 16px;
+      flex-shrink: 0;
+    }
+    .brand-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .lang-switcher {
+      display: inline-flex;
+      background: var(--surface-low);
+      border: 1px solid var(--outline);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 4px;
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--text);
+      padding: 8px 14px;
+      min-height: 38px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.18s ease, color 0.18s ease;
+    }
+    .lang-btn:hover { background: var(--primary-container); }
+    .lang-btn.active {
+      background: var(--primary);
+      color: #FFFFFF;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 20px 16px 44px;
+    }
+    .intro-card {
+      background: rgba(210, 241, 218, 0.55);
+      border: 1px solid var(--outline);
+      border-radius: 18px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--primary);
+      background: rgba(255, 255, 255, 0.8);
+      border: 1px solid var(--outline);
+      border-radius: 999px;
+      padding: 4px 12px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      font-size: 26px;
+      color: var(--primary);
+      margin-bottom: 8px;
+      line-height: 1.3;
+    }
+    .intro-text {
+      color: var(--on-primary-container);
+      font-size: 15.5px;
+      margin-bottom: 16px;
+    }
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 10px;
+    }
+    .meta-item {
+      background: rgba(255, 255, 255, 0.86);
+      border: 1px solid var(--outline);
+      border-radius: 12px;
+      padding: 10px 12px;
+    }
+    .meta-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 2px;
+    }
+    .meta-value {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text);
+      word-break: break-word;
+    }
+    .meta-value a,
+    .contact-value a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+    .meta-value a:hover,
+    .contact-value a:hover {
+      color: var(--primary-dark);
+      text-decoration: underline;
+    }
+    .section-card {
+      background: var(--surface);
+      border: 1px solid var(--outline);
+      border-radius: 18px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+      box-shadow: 0 1px 3px rgba(21, 32, 24, 0.04);
+    }
+    .section-card h2 {
+      font-size: 18px;
+      color: var(--primary);
+      margin-bottom: 10px;
+      line-height: 1.35;
+    }
+    .section-card p {
+      margin-bottom: 9px;
+      font-size: 15px;
+      color: var(--text);
+    }
+    .section-card p:last-child { margin-bottom: 0; }
+    .section-list {
+      list-style: none;
+      margin: 6px 0 10px;
+      padding: 0;
+    }
+    .section-list li {
+      position: relative;
+      padding-left: 18px;
+      margin-bottom: 8px;
+      font-size: 14.8px;
+      color: var(--text);
+    }
+    .section-list li::before {
+      content: "•";
+      position: absolute;
+      left: 4px;
+      top: 0;
+      color: var(--primary);
+      font-weight: 700;
+    }
+    .section-list li:last-child { margin-bottom: 0; }
+    .contact-box {
+      background: var(--surface-low);
+      border: 1px solid var(--outline);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-top: 10px;
+      display: grid;
+      gap: 8px;
+    }
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-size: 14.8px;
+    }
+    .contact-label {
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .contact-value {
+      color: var(--text);
+      word-break: break-word;
+    }
+    .footer-card {
+      background: #E3F4E7;
+      border: 1px solid var(--outline);
+      border-radius: 16px;
+      padding: 15px 18px;
+      font-size: 14px;
+      color: #102B19;
+      margin-top: 18px;
+    }
+    .meta-line {
+      text-align: center;
+      margin-top: 22px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    @media (max-width: 520px) {
+      .header-inner { padding: 10px 14px; }
+      .lang-switcher { width: 100%; justify-content: space-between; }
+      .lang-btn { flex: 1; text-align: center; padding: 8px 6px; font-size: 13.5px; }
+      .intro-card, .section-card { padding: 16px; }
+      h1 { font-size: 23px; }
+      .section-card h2 { font-size: 17px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true">ॐ</span>
+        <span class="brand-title" id="brandTitle">दिव्य लोक दर्शन</span>
+      </div>
+      <nav class="lang-switcher" aria-label="Language selection">
+        <button type="button" class="lang-btn active" data-lang="hi" onclick="setLanguage('hi')">हिन्दी</button>
+        <button type="button" class="lang-btn" data-lang="mr" onclick="setLanguage('mr')">मराठी</button>
+        <button type="button" class="lang-btn" data-lang="en" onclick="setLanguage('en')">English</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="intro-card">
+      <div class="badge" id="statusBadge">अद्यतनित गोपनीयता नीति • ऐप की वास्तविक कार्यप्रणाली पर आधारित</div>
+      <h1 id="pageHeading">गोपनीयता नीति</h1>
+      <p class="intro-text" id="introSummary">यह गोपनीयता नीति "दिव्य लोक दर्शन" ऐप के वर्तमान संस्करण की वास्तविक कार्यप्रणाली, धार्मिक-पौराणिक पठन सामग्री, अनुमतियों, Google AdMob बैनर एवं इंटरस्टिशियल विज्ञापनों तथा स्थानीय डेटा उपयोग को स्पष्ट रूप से बताती है।</p>
+      <div class="meta-grid">
+        <div class="meta-item">
+          <div class="meta-label" id="metaAppLabel">ऐप का नाम</div>
+          <div class="meta-value" id="metaAppValue">दिव्य लोक दर्शन</div>
+        </div>
+        <div class="meta-item">
+          <div class="meta-label" id="metaDevLabel">डेवलपर का नाम</div>
+          <div class="meta-value">Rinku B Pawar</div>
+        </div>
+        <div class="meta-item">
+          <div class="meta-label" id="metaEmailLabel">डेवलपर ईमेल</div>
+          <div class="meta-value"><a href="mailto:pawarrinku163@gmail.com">pawarrinku163@gmail.com</a></div>
+        </div>
+        <div class="meta-item">
+          <div class="meta-label" id="metaDateLabel">अंतिम अपडेट तिथि</div>
+          <div class="meta-value" id="metaDateValue">30 दिसंबर 2026</div>
+        </div>
+      </div>
+    </div>
+
+    <div id="sectionsContainer">
+      <section class="section-card">
+        <h2>1. ऐप का उद्देश्य और धार्मिक-पौराणिक पठन सामग्री</h2>
+        <p>"दिव्य लोक दर्शन" एक धार्मिक एवं पौराणिक पठन ऐप है, जिसका उद्देश्य सनातन परंपरा में वर्णित लोकों और दिव्य धामों की जानकारी को सरल और व्यवस्थित रूप में पाठकों तक पहुँचाना है।</p>
+        <p>इस ऐप में सात ऊर्ध्व लोक, सात अधोलोक, दिव्य धाम, देवताओं के लोक, 28 नरक लोक और अन्य पौराणिक लोकों की विस्तृत जानकारी ऐप के भीतर ही ऑफ़लाइन रूप से पढ़ने के लिए उपलब्ध है।</p>
+        <p>ऐप में खोज (Search), लाइट व डार्क थीम, अक्षर का आकार बदलने, लेख कॉपी करने और वैकल्पिक स्थानीय दैनिक दिव्य संदेश जैसी सरल पठन सुविधाएँ शामिल हैं।</p>
+      </section>
+      <section class="section-card">
+        <h2>2. संपर्क करें (Contact Us)</h2>
+        <p>इस गोपनीयता नीति के संबंध में किसी भी प्रश्न, सुझाव या जानकारी के लिए आप सीधे डेवलपर से संपर्क कर सकते हैं:</p>
+        <div class="contact-box">
+          <div class="contact-row"><span class="contact-label">ऐप का नाम:</span><span class="contact-value">दिव्य लोक दर्शन</span></div>
+          <div class="contact-row"><span class="contact-label">डेवलपर का नाम:</span><span class="contact-value">Rinku B Pawar</span></div>
+          <div class="contact-row"><span class="contact-label">ईमेल:</span><span class="contact-value"><a href="mailto:pawarrinku163@gmail.com">pawarrinku163@gmail.com</a></span></div>
+        </div>
+      </section>
+    </div>
+
+    <div class="footer-card" id="footerNote">नोट: यह नीति ऐप के वर्तमान वास्तविक संस्करण के आधार पर तैयार की गई है। भविष्य में लाइव AdMob विज्ञापन या नई सुविधाएँ जोड़े जाने पर इसे उसी के अनुसार अद्यतन किया जाएगा।</div>
+    <p class="meta-line" id="developerLine">ऐप: दिव्य लोक दर्शन • डेवलपर: Rinku B Pawar • pawarrinku163@gmail.com</p>
+  </main>
+
+  <script>
+    const BASE_UPDATED_ISO = "2026-12-30";
+    const APP_EMAIL = "pawarrinku163@gmail.com";
+    const DEV_NAME = "Rinku B Pawar";
+
+    const MONTH_NAMES = {
+      hi: ["जनवरी", "फ़रवरी", "मार्च", "अप्रैल", "मई", "जून", "जुलाई", "अगस्त", "सितंबर", "अक्तूबर", "नवंबर", "दिसंबर"],
+      mr: ["जानेवारी", "फेब्रुवारी", "मार्च", "एप्रिल", "मे", "जून", "जुलै", "ऑगस्ट", "सप्टेंबर", "ऑक्टोबर", "नोव्हेंबर", "डिसेंबर"],
+      en: ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+    };
+
+    function getEffectiveUpdatedDate() {
+      const baseParts = BASE_UPDATED_ISO.split("-").map(Number);
+      const baseDate = new Date(baseParts[0], baseParts[1] - 1, baseParts[2]);
+      if (document.lastModified) {
+        const parsed = new Date(document.lastModified);
+        if (!isNaN(parsed.getTime()) && parsed > baseDate) {
+          return parsed;
+        }
+      }
+      return baseDate;
+    }
+
+    function formatUpdatedDate(lang) {
+      const d = getEffectiveUpdatedDate();
+      const months = MONTH_NAMES[lang] || MONTH_NAMES.en;
+      return d.getDate() + " " + months[d.getMonth()] + " " + d.getFullYear();
+    }
+
+    const POLICY_DATA = {
+      hi: {
+        htmlLang: "hi",
+        docTitle: "दिव्य लोक दर्शन — गोपनीयता नीति",
+        brandTitle: "दिव्य लोक दर्शन",
+        pageHeading: "गोपनीयता नीति",
+        statusBadge: "अद्यतनित गोपनीयता नीति • ऐप की वास्तविक कार्यप्रणाली पर आधारित",
+        introSummary: "यह गोपनीयता नीति \"दिव्य लोक दर्शन\" ऐप के वर्तमान संस्करण की वास्तविक कार्यप्रणाली, धार्मिक-पौराणिक पठन सामग्री, अनुमतियों, Google AdMob बैनर एवं इंटरस्टिशियल विज्ञापनों तथा स्थानीय डेटा उपयोग को स्पष्ट रूप से बताती है।",
+        metaAppLabel: "ऐप का नाम",
+        metaAppValue: "दिव्य लोक दर्शन",
+        metaDevLabel: "डेवलपर का नाम",
+        metaEmailLabel: "डेवलपर ईमेल",
+        metaDateLabel: "अंतिम अपडेट तिथि",
+        contactLabels: {
+          app: "ऐप का नाम:",
+          dev: "डेवलपर का नाम:",
+          email: "ईमेल:"
+        },
+        sections: [
+          {
+            title: "1. ऐप का उद्देश्य और धार्मिक-पौराणिक पठन सामग्री",
+            paragraphs: [
+              "\"दिव्य लोक दर्शन\" एक धार्मिक एवं पौराणिक पठन ऐप है, जिसका उद्देश्य सनातन परंपरा में वर्णित लोकों और दिव्य धामों की जानकारी को सरल और व्यवस्थित रूप में पाठकों तक पहुँचाना है।",
+              "इस ऐप में सात ऊर्ध्व लोक, सात अधोलोक, दिव्य धाम, देवताओं के लोक, 28 नरक लोक और अन्य पौराणिक लोकों की विस्तृत जानकारी ऐप के भीतर ही ऑफ़लाइन रूप से पढ़ने के लिए उपलब्ध है।",
+              "ऐप में खोज (Search), लाइट व डार्क थीम, अक्षर का आकार बदलने, लेख कॉपी करने और वैकल्पिक स्थानीय दैनिक दिव्य संदेश जैसी सरल पठन सुविधाएँ शामिल हैं।"
+            ]
+          },
+          {
+            title: "2. डेटा संग्रह, उपयोग और साझाकरण (Data Collection, Usage & Sharing)",
+            paragraphs: [
+              "डेटा संग्रह: डेवलपर द्वारा इस ऐप में किसी भी प्रकार का खाता, लॉग-इन, नाम, मोबाइल नंबर, ईमेल पता, सटीक लोकेशन, फ़ोटो, संपर्क या व्यक्तिगत पहचान संबंधी जानकारी एकत्र नहीं की जाती है।",
+              "स्थानीय सेटिंग्स (Data Usage): आपके द्वारा चुनी गई भाषा (हिन्दी, मराठी या English), लाइट/डार्क थीम, पठन पृष्ठों के अक्षर का आकार और दैनिक सूचना स्थिति केवल आपके डिवाइस के स्थानीय संग्रह (Android Preferences DataStore) में सुरक्षित रहती है और केवल आपकी पसंद याद रखने के लिए उपयोग होती है। यह जानकारी डेवलपर के किसी बाहरी सर्वर पर नहीं भेजी जाती है।",
+              "कॉपी सुविधा और क्लिपबोर्ड: किसी पठन पृष्ठ के ऊपर दिए गए कॉपी आइकन बटन पर टैप करने पर केवल उसी लेख का पूरा पाठ आपके डिवाइस के सिस्टम क्लिपबोर्ड में कॉपी होता है। ऐप आपके टैप किए बिना क्लिपबोर्ड का डेटा कभी नहीं पढ़ता, न सहेजता है और न कहीं भेजता है।",
+              "डेटा साझाकरण: डेवलपर किसी भी उपयोगकर्ता का व्यक्तिगत डेटा किसी तीसरे पक्ष को बेचता, किराए पर देता या साझा नहीं करता है। विज्ञापन प्रदर्शित करने हेतु Google Mobile Ads SDK (AdMob) अपनी नीतियों के अनुसार मानक डिवाइस व नेटवर्क संकेतों का उपयोग कर सकता है।"
+            ]
+          },
+          {
+            title: "3. Google AdMob बैनर और इंटरस्टिशियल विज्ञापन",
+            paragraphs: [
+              "बैनर विज्ञापन: होम पृष्ठ, श्रेणी पृष्ठों, पठन पृष्ठों, सूचना पृष्ठ तथा सेटिंग्स, ऐप के बारे में और गोपनीयता नीति पृष्ठों के निचले भाग में Google Mobile Ads SDK (AdMob) के माध्यम से बैनर विज्ञापन दिखाए जाते हैं।",
+              "इंटरस्टिशियल विज्ञापन का नियम: ऐप के सक्रिय (Foreground) उपयोग के कम से कम 3 मिनट पूरे होने के बाद ही एक पृष्ठ से दूसरे पृष्ठ पर जाने, वापस आने या विकल्प बदलने (Page Navigation) के समय फ़ुल-स्क्रीन इंटरस्टिशियल विज्ञापन दिखाया जा सकता है।",
+              "विज्ञापन सीमाएँ: स्वागत पृष्ठ (Welcome Page) पर, ऐप से बाहर जाते समय (Exit / Continue संवाद के दौरान) तथा किसी पठन पृष्ठ पर पढ़ते समय बीच में कोई इंटरस्टिशियल विज्ञापन नहीं दिखाया जाता है।",
+              "वर्तमान संस्करण में Google AdMob के आधिकारिक परीक्षण (Test) विज्ञापन यूनिट (Banner और Interstitial Test Ads) उपयोग किए गए हैं। विज्ञापन लोड करने के लिए Google Mobile Ads SDK मानक डिवाइस व नेटवर्क जानकारी संसाधित कर सकता है, जो Google की विज्ञापन और गोपनीयता नीति के अधीन होती है।"
+            ]
+          },
+          {
+            title: "4. ऐप अनुमतियाँ और उनका उपयोग (App Permissions)",
+            paragraphs: [
+              "ऐप केवल वास्तविक कार्यप्रणाली के लिए आवश्यक निम्न Android अनुमतियाँ घोषित करता है:"
+            ],
+            bullets: [
+              "INTERNET: केवल Google AdMob बैनर व इंटरस्टिशियल विज्ञापन लोड करने के लिए।",
+              "ACCESS_NETWORK_STATE: विज्ञापन अनुरोध से पहले नेटवर्क उपलब्धता जाँचने के लिए।",
+              "POST_NOTIFICATIONS (Android 13 व ऊपर): अनुमति मिलने पर प्रतिदिन सुबह, दोपहर और शाम के स्थानीय दिव्य संदेश दिखाने के लिए।",
+              "RECEIVE_BOOT_COMPLETED: डिवाइस रीस्टार्ट होने के बाद स्थानीय दैनिक सूचना समय-सारणी को पुनः स्थापित करने के लिए।"
+            ],
+            afterParagraphs: [
+              "यह ऐप Location, Camera, Microphone, Contacts, Phone, SMS या Storage/Media जैसी कोई भी अतिरिक्त अनुमति नहीं माँगता है।"
+            ]
+          },
+          {
+            title: "5. डेटा सुरक्षा (Data Security)",
+            paragraphs: [
+              "डेवलपर का अपना कोई बाहरी सर्वर, उपयोगकर्ता खाता प्रणाली या क्लाउड डेटाबेस नहीं है। आपकी पठन गतिविधि और ऐप सेटिंग्स केवल आपके डिवाइस के सुरक्षित स्थानीय स्टोरेज (Android Preferences DataStore) में रहती हैं।",
+              "विज्ञापन लोड करते समय Google Mobile Ads SDK का नेटवर्क संचार सीधे Google के सर्वरों के साथ मानक एन्क्रिप्टेड कनेक्शन (HTTPS) के माध्यम से होता है।"
+            ]
+          },
+          {
+            title: "6. बच्चों की गोपनीयता (Children's Privacy)",
+            paragraphs: [
+              "\"दिव्य लोक दर्शन\" एक सामान्य धार्मिक एवं पौराणिक पठन ऐप है। डेवलपर जानबूझकर 13 वर्ष से कम आयु के बच्चों या किसी भी उपयोगकर्ता से कोई व्यक्तिगत जानकारी एकत्र नहीं करता है।",
+              "ऐप में किसी प्रकार का लॉग-इन, चैट, फ़ॉर्म या उपयोगकर्ता द्वारा सामग्री अपलोड करने की सुविधा नहीं है। यदि किसी अभिभावक को गोपनीयता से संबंधित कोई शंका या प्रश्न हो, तो वे नीचे दिए गए ईमेल पर डेवलपर से संपर्क कर सकते हैं।"
+            ]
+          },
+          {
+            title: "7. बाहरी लिंक (External Links)",
+            paragraphs: [
+              "वर्तमान संस्करण में ऐप की पठन सामग्री, सेटिंग्स या मेन्यू स्वयं कोई बाहरी वेबसाइट या थर्ड-पार्टी लिंक नहीं खोलते हैं।",
+              "हालाँकि, Google Mobile Ads SDK के माध्यम से दिखाए गए विज्ञापनों पर टैप करने से आप विज्ञापनदाता या Google से संबंधित किसी बाहरी वेबसाइट या ऐप स्टोर पर जा सकते हैं। ऐसी बाहरी वेबसाइटों की सामग्री और गोपनीयता प्रथाएँ उनकी अपनी नीतियों के अधीन होती हैं, जिनके लिए डेवलपर उत्तरदायी नहीं है।"
+            ]
+          },
+          {
+            title: "8. नीति में परिवर्तन (Policy Changes)",
+            paragraphs: [
+              "भविष्य में ऐप की सुविधाओं में बदलाव होने पर—जैसे परीक्षण (Test) AdMob आईडी से लाइव विज्ञापन पर स्विच करने या कोई नई सुविधा जोड़ने पर—इस गोपनीयता नीति को अद्यतन किया जा सकता है।",
+              "हर अपडेट के साथ इस पृष्ठ के शीर्ष पर \"अंतिम अपडेट तिथि\" को अद्यतन किया जाएगा। अपडेट के बाद ऐप का उपयोग जारी रखना संशोधित नीति की स्वीकृति माना जाएगा।"
+            ]
+          },
+          {
+            title: "9. संपर्क करें (Contact Us)",
+            paragraphs: [
+              "इस गोपनीयता नीति के बारे में किसी भी प्रश्न, सुझाव या सहायता के लिए आप सीधे डेवलपर से संपर्क कर सकते हैं:"
+            ],
+            isContact: true
+          }
+        ],
+        footerNote: "नोट: यह नीति ऐप के वर्तमान वास्तविक संस्करण के आधार पर तैयार की गई है। भविष्य में लाइव AdMob विज्ञापन या नई सुविधाएँ जोड़े जाने पर इसे उसी के अनुसार अद्यतन किया जाएगा।",
+        developerLine: "ऐप: दिव्य लोक दर्शन • डेवलपर: Rinku B Pawar • pawarrinku163@gmail.com"
+      },
+      mr: {
+        htmlLang: "mr",
+        docTitle: "दिव्य लोक दर्शन — गोपनीयता धोरण",
+        brandTitle: "दिव्य लोक दर्शन",
+        pageHeading: "गोपनीयता धोरण",
+        statusBadge: "अद्ययावत गोपनीयता धोरण • अ‍ॅपच्या प्रत्यक्ष कार्यपद्धतीवर आधारित",
+        introSummary: "हे गोपनीयता धोरण \"दिव्य लोक दर्शन\" अ‍ॅपच्या सध्याच्या आवृत्तीतील प्रत्यक्ष कार्यपद्धती, धार्मिक-पौराणिक वाचन सामग्री, परवानग्या, Google AdMob बॅनर व इंटरस्टिशियल जाहिराती आणि स्थानिक डेटा वापर स्पष्टपणे मांडते.",
+        metaAppLabel: "अ‍ॅपचे नाव",
+        metaAppValue: "दिव्य लोक दर्शन",
+        metaDevLabel: "डेव्हलपरचे नाव",
+        metaEmailLabel: "डेव्हलपर ईमेल",
+        metaDateLabel: "शेवटची अद्यतन तारीख",
+        contactLabels: {
+          app: "अ‍ॅपचे नाव:",
+          dev: "डेव्हलपरचे नाव:",
+          email: "ईमेल:"
+        },
+        sections: [
+          {
+            title: "1. अ‍ॅपचा उद्देश आणि धार्मिक-पौराणिक वाचन सामग्री",
+            paragraphs: [
+              "\"दिव्य लोक दर्शन\" हे धार्मिक व पौराणिक वाचन अ‍ॅप असून, सनातन परंपरेतील विविध लोक आणि दिव्य धामांची माहिती सोप्या व सुसंगत भाषेत वाचकांपर्यंत पोहोचवणे हा याचा उद्देश आहे.",
+              "या अ‍ॅपमध्ये सात ऊर्ध्व लोक, सात अधोलोक, दिव्य धाम, देवतांचे लोक, 28 नरक लोक आणि इतर पौराणिक लोकांची सविस्तर माहिती अ‍ॅपमध्येच ऑफलाइन वाचण्यासाठी उपलब्ध आहे.",
+              "अ‍ॅपमध्ये शोध (Search), लाइट व डार्क थीम, अक्षरांचा आकार बदलणे, लेख कॉपी करणे आणि ऐच्छिक स्थानिक दैनिक दिव्य संदेश यांसारख्या साध्या वाचन सुविधा आहेत."
+            ]
+          },
+          {
+            title: "2. डेटा संकलन, वापर आणि शेअरिंग (Data Collection, Usage & Sharing)",
+            paragraphs: [
+              "डेटा संकलन: डेव्हलपरकडून या अ‍ॅपमध्ये कोणतेही खाते, लॉग-इन, नाव, मोबाईल क्रमांक, ईमेल पत्ता, अचूक लोकेशन, फोटो, संपर्क किंवा वैयक्तिक ओळखीची माहिती गोळा केली जात नाही.",
+              "स्थानिक सेटिंग्ज (Data Usage): आपण निवडलेली भाषा (हिन्दी, मराठी किंवा English), लाइट/डार्क थीम, वाचन पृष्ठांचा अक्षर आकार आणि दैनिक सूचना स्थिती फक्त आपल्या डिव्हाइसवरील स्थानिक स्टोरेजमध्ये (Android Preferences DataStore) जतन केली जाते आणि केवळ आपली पसंती लक्षात ठेवण्यासाठी वापरली जाते. ही माहिती कोणत्याही बाह्य सर्व्हरवर पाठवली जात नाही.",
+              "कॉपी सुविधा आणि क्लिपबोर्ड: वाचन पृष्ठाच्या वर दिलेल्या कॉपी आयकॉन बटणावर टॅप केल्यावर फक्त त्या लेखाचा संपूर्ण मजकूर आपल्या डिव्हाइसच्या क्लिपबोर्डवर कॉपी होतो. आपण टॅप केल्याशिवाय अ‍ॅप क्लिपबोर्डमधील डेटा कधीही वाचत नाही, साठवत नाही किंवा पाठवत नाही.",
+              "डेटा शेअरिंग: डेव्हलपर कोणत्याही वापरकर्त्याचा वैयक्तिक डेटा तृतीय पक्षाला विकत, भाड्याने देत किंवा शेअर करत नाही. जाहिराती दाखवण्यासाठी Google Mobile Ads SDK (AdMob) स्वतःच्या धोरणांनुसार मानक डिव्हाइस व नेटवर्क सिग्नल वापरू शकते."
+            ]
+          },
+          {
+            title: "3. Google AdMob बॅनर आणि इंटरस्टिशियल जाहिराती",
+            paragraphs: [
+              "बॅनर जाहिराती: मुख्य पृष्ठ, श्रेणी पृष्ठे, वाचन पृष्ठे, सूचना पृष्ठ तसेच सेटिंग्ज, अ‍ॅपविषयी आणि गोपनीयता धोरण पृष्ठांच्या तळाशी Google Mobile Ads SDK (AdMob) द्वारे बॅनर जाहिराती दाखवल्या जातात.",
+              "इंटरस्टिशियल जाहिरातीचा नियम: अ‍ॅपच्या सक्रिय (Foreground) वापराची किमान 3 मिनिटे पूर्ण झाल्यानंतरच एका पृष्ठावरून दुसऱ्या पृष्ठावर जाताना, मागे येताना किंवा पर्याय बदलताना (Page Navigation) पूर्ण-स्क्रीन इंटरस्टिशियल जाहिरात दाखवली जाऊ शकते.",
+              "जाहिरात मर्यादा: स्वागत पृष्ठावर (Welcome Page), अ‍ॅपमधून बाहेर पडताना (Exit / Continue संवादादरम्यान) तसेच वाचन पृष्ठावर वाचत असताना मध्येच कोणतीही इंटरस्टिशियल जाहिरात दाखवली जात नाही.",
+              "सध्याच्या आवृत्तीत Google AdMob चे अधिकृत चाचणी (Test) जाहिरात युनिट (Banner व Interstitial Test Ads) वापरले आहेत. जाहिराती लोड करण्यासाठी Google Mobile Ads SDK मानक डिव्हाइस व नेटवर्क माहिती वापरू शकते, जी Google च्या जाहिरात आणि गोपनीयता धोरणांच्या अधीन असते."
+            ]
+          },
+          {
+            title: "4. अ‍ॅप परवानग्या आणि त्यांचा वापर (App Permissions)",
+            paragraphs: [
+              "अ‍ॅप फक्त प्रत्यक्ष कार्यपद्धतीसाठी आवश्यक असलेल्या खालील Android परवानग्या जाहीर करते:"
+            ],
+            bullets: [
+              "INTERNET: फक्त Google AdMob बॅनर व इंटरस्टिशियल जाहिराती लोड करण्यासाठी.",
+              "ACCESS_NETWORK_STATE: जाहिरात विनंतीपूर्वी नेटवर्क उपलब्धता तपासण्यासाठी.",
+              "POST_NOTIFICATIONS (Android 13 व त्यावरील): परवानगी दिल्यावर दररोज सकाळ, दुपार आणि संध्याकाळचे स्थानिक दिव्य संदेश दाखवण्यासाठी.",
+              "RECEIVE_BOOT_COMPLETED: डिव्हाइस रीस्टार्ट झाल्यानंतर स्थानिक दैनिक सूचनांचे वेळापत्रक पुन्हा सुरू करण्यासाठी."
+            ],
+            afterParagraphs: [
+              "हे अ‍ॅप Location, Camera, Microphone, Contacts, Phone, SMS किंवा Storage/Media यांसारखी कोणतीही अतिरिक्त परवानगी मागत नाही."
+            ]
+          },
+          {
+            title: "5. डेटा सुरक्षा (Data Security)",
+            paragraphs: [
+              "डेव्हलपरचा स्वतःचा कोणताही बाह्य सर्व्हर, खाते प्रणाली किंवा क्लाउड डेटाबेस नाही. आपली वाचन माहिती व अ‍ॅप सेटिंग्ज केवळ आपल्या डिव्हाइसवरील सुरक्षित स्थानिक स्टोरेजमध्ये (Android Preferences DataStore) राहतात.",
+              "जाहिराती लोड करताना Google Mobile Ads SDK चा नेटवर्क संवाद थेट Google च्या सर्व्हरशी मानक एन्क्रिप्टेड कनेक्शन (HTTPS) द्वारे होतो."
+            ]
+          },
+          {
+            title: "6. मुलांची गोपनीयता (Children's Privacy)",
+            paragraphs: [
+              "\"दिव्य लोक दर्शन\" हे सामान्य धार्मिक व पौराणिक वाचन अ‍ॅप आहे. डेव्हलपर जाणीवपूर्वक 13 वर्षांखालील मुलांची किंवा कोणत्याही वापरकर्त्याची वैयक्तिक माहिती गोळा करत नाही.",
+              "अ‍ॅपमध्ये लॉग-इन, चॅट, फॉर्म किंवा सामग्री अपलोड करण्याची सुविधा नाही. कोणत्याही पालकास गोपनीयतेबाबत प्रश्न असल्यास ते खालील ईमेलवर डेव्हलपरशी संपर्क साधू शकतात."
+            ]
+          },
+          {
+            title: "7. बाह्य दुवे (External Links)",
+            paragraphs: [
+              "सध्याच्या आवृत्तीत अ‍ॅपमधील वाचन सामग्री, सेटिंग्ज किंवा मेन्यू स्वतः कोणतीही बाह्य वेबसाइट किंवा थर्ड-पार्टी लिंक उघडत नाहीत.",
+              "तथापि, Google Mobile Ads SDK द्वारे दाखवलेल्या जाहिरातींवर टॅप केल्यास आपण जाहिरातदार किंवा Google शी संबंधित बाह्य वेबसाइट किंवा अ‍ॅप स्टोअरवर जाऊ शकता. अशा बाह्य वेबसाइट्सची सामग्री आणि गोपनीयता धोरणे त्यांच्या स्वतःच्या नियमांनुसार असतात."
+            ]
+          },
+          {
+            title: "8. धोरणातील बदल (Policy Changes)",
+            paragraphs: [
+              "भविष्यात अ‍ॅपच्या वैशिष्ट्यांमध्ये बदल झाल्यास—जसे की चाचणी (Test) AdMob आयडीऐवजी लाइव्ह जाहिराती सुरू केल्यास किंवा नवीन सुविधा जोडल्यास—हे गोपनीयता धोरण अद्ययावत केले जाऊ शकते.",
+              "प्रत्येक अपडेटसोबत या पृष्ठाच्या शीर्षस्थानी \"शेवटची अद्यतन तारीख\" अद्ययावत केली जाईल. बदलानंतर अ‍ॅप वापरणे सुरू ठेवल्यास ते अद्ययावत धोरणाची संमती मानली जाईल."
+            ]
+          },
+          {
+            title: "9. संपर्क साधा (Contact Us)",
+            paragraphs: [
+              "या गोपनीयता धोरणाबाबत कोणताही प्रश्न, सूचना किंवा मदतीसाठी आपण थेट डेव्हलपरशी संपर्क साधू शकता:"
+            ],
+            isContact: true
+          }
+        ],
+        footerNote: "टीप: हे धोरण अ‍ॅपच्या सध्याच्या प्रत्यक्ष आवृत्तीवर आधारित आहे. भविष्यात लाइव्ह AdMob जाहिराती किंवा नवीन वैशिष्ट्ये जोडल्यास हे धोरण त्यानुसार अद्ययावत केले जाईल.",
+        developerLine: "अ‍ॅप: दिव्य लोक दर्शन • डेव्हलपर: Rinku B Pawar • pawarrinku163@gmail.com"
+      },
+      en: {
+        htmlLang: "en",
+        docTitle: "Divya Lok Darshan — Privacy Policy",
+        brandTitle: "Divya Lok Darshan",
+        pageHeading: "Privacy Policy",
+        statusBadge: "Updated Privacy Policy • Based on Actual App Behavior",
+        introSummary: "This Privacy Policy clearly explains the real functionality, religious and Puranic reading content, Android permissions, Google AdMob banner and interstitial ad rules, and local data handling in the current version of \"Divya Lok Darshan\".",
+        metaAppLabel: "App Name",
+        metaAppValue: "Divya Lok Darshan",
+        metaDevLabel: "Developer Name",
+        metaEmailLabel: "Developer Email",
+        metaDateLabel: "Last Updated",
+        contactLabels: {
+          app: "App Name:",
+          dev: "Developer Name:",
+          email: "Email:"
+        },
+        sections: [
+          {
+            title: "1. App Purpose & Religious-Puranic Reading Content",
+            paragraphs: [
+              "Divya Lok Darshan is a religious and Puranic reading app designed to present traditional descriptions of sacred realms and divine abodes in a clear, accessible format.",
+              "Detailed articles covering the Seven Upper Realms (Sapta Urdhva Lokas), Seven Lower Realms (Sapta Adho Lokas), Divine Abodes (Divya Dhams), Deities' Realms, 28 Naraka Realms, and other Puranic realms are bundled directly inside the app for offline reading.",
+              "Simple reading utilities include search, Light/Dark theme selection, adjustable reading text size, one-tap article copy, and optional local daily devotional notifications."
+            ]
+          },
+          {
+            title: "2. Data Collection, Usage & Sharing",
+            paragraphs: [
+              "Data Collection: Divya Lok Darshan does not require an account or login, and the developer does not collect your name, phone number, email address, precise location, photos, contacts, or personal identity data.",
+              "Local Preferences (Data Usage): Your selected language (Hindi, Marathi, or English), Light/Dark theme, reading page text size, and local daily notification schedule state are stored strictly on your device using Android Preferences DataStore solely to remember your preferences. None of this data is sent to any developer server.",
+              "Copy Action & Clipboard: Tapping the Copy icon button on a Reading Page writes only that article's text to your device's system Clipboard. The app never reads background clipboard contents and never uploads or shares copied text.",
+              "Data Sharing: The developer does not sell, rent, or share personal user data with third parties. To serve advertisements, the Google Mobile Ads SDK (AdMob) may process standard device and network signals according to Google's privacy and advertising policies."
+            ]
+          },
+          {
+            title: "3. Google AdMob Banner & Interstitial Ads",
+            paragraphs: [
+              "Banner Ads: Google Mobile Ads SDK (AdMob) banner ads are shown in a dedicated bottom area on the Home, Category List, Reading/Detail, Notifications, Settings, About App, and Privacy Policy screens.",
+              "Interstitial Ad Rule: A full-screen interstitial ad may be shown only after at least 3 minutes of active foreground usage, and strictly during page navigation transitions (opening a page, returning back, or switching options).",
+              "Strict Ad Exclusions: No interstitial ads are ever shown on the Welcome screen, during active reading inside a Reading Page, or when leaving the app (Exit / Continue dialog).",
+              "The current build uses official Google AdMob Test Ad Unit IDs (Test Banner and Test Interstitial). To request and display ads, the Google Mobile Ads SDK may process standard device and network information governed by Google's advertising and privacy policies."
+            ]
+          },
+          {
+            title: "4. App Permissions & Their Purpose",
+            paragraphs: [
+              "The app declares only the Android permissions strictly required by its actual features:"
+            ],
+            bullets: [
+              "INTERNET: Used to load Google AdMob banner and interstitial ads.",
+              "ACCESS_NETWORK_STATE: Used to check network connectivity before requesting ads.",
+              "POST_NOTIFICATIONS (Android 13+): Used when granted to show local morning, afternoon, and evening devotional notifications.",
+              "RECEIVE_BOOT_COMPLETED: Used to restore the local daily notification schedule after device restart."
+            ],
+            afterParagraphs: [
+              "The app does not request Location, Camera, Microphone, Contacts, Phone, SMS, or Storage/Media permissions."
+            ]
+          },
+          {
+            title: "5. Data Security",
+            paragraphs: [
+              "The developer does not operate an external backend server, account system, or cloud database for user data. All reading activity and app preferences stay locally in your device's protected storage (Android Preferences DataStore).",
+              "Any network requests made by the Google Mobile Ads SDK communicate directly with Google's servers over standard encrypted HTTPS connections."
+            ]
+          },
+          {
+            title: "6. Children's Privacy",
+            paragraphs: [
+              "Divya Lok Darshan is a general religious and Puranic reading app. The developer does not knowingly collect personal information from children under 13 or from users of any age.",
+              "The app has no login forms, chat, comments, or user content uploads. If a parent or guardian has any privacy concern or question, please contact the developer using the email address below."
+            ]
+          },
+          {
+            title: "7. External Links",
+            paragraphs: [
+              "Currently, the app's own reading content, menus, and settings screens do not open external websites or third-party links.",
+              "However, tapping advertisements served by Google Mobile Ads SDK may direct you to an external website or app store operated by an advertiser or Google. Those third-party destinations have their own privacy policies, and the developer is not responsible for their content or practices."
+            ]
+          },
+          {
+            title: "8. Policy Changes",
+            paragraphs: [
+              "This Privacy Policy may be updated whenever app features change—for example, when transitioning from AdMob Test IDs to live AdMob ads or adding new functionality.",
+              "Each update will be reflected by the Last Updated date at the top of this page. Continuing to use the app after changes are posted indicates acceptance of the revised policy."
+            ]
+          },
+          {
+            title: "9. Contact Us",
+            paragraphs: [
+              "For any questions, feedback, or inquiries regarding this Privacy Policy, you may contact the developer directly:"
+            ],
+            isContact: true
+          }
+        ],
+        footerNote: "Note: This Privacy Policy accurately reflects the current build of Divya Lok Darshan and will be updated whenever live AdMob IDs or new features are introduced.",
+        developerLine: "App: Divya Lok Darshan • Developer: Rinku B Pawar • pawarrinku163@gmail.com"
+      }
+    };
+
+    function setLanguage(lang) {
+      const data = POLICY_DATA[lang] || POLICY_DATA.hi;
+      document.documentElement.lang = data.htmlLang;
+      document.title = data.docTitle;
+      document.getElementById("brandTitle").textContent = data.brandTitle;
+      document.getElementById("pageHeading").textContent = data.pageHeading;
+      document.getElementById("statusBadge").textContent = data.statusBadge;
+      document.getElementById("introSummary").textContent = data.introSummary;
+      document.getElementById("metaAppLabel").textContent = data.metaAppLabel;
+      document.getElementById("metaAppValue").textContent = data.metaAppValue;
+      document.getElementById("metaDevLabel").textContent = data.metaDevLabel;
+      document.getElementById("metaEmailLabel").textContent = data.metaEmailLabel;
+      document.getElementById("metaDateLabel").textContent = data.metaDateLabel;
+      document.getElementById("metaDateValue").textContent = formatUpdatedDate(lang);
+      document.getElementById("footerNote").textContent = data.footerNote;
+      document.getElementById("developerLine").textContent = data.developerLine;
+
+      const container = document.getElementById("sectionsContainer");
+      container.innerHTML = "";
+      data.sections.forEach(section => {
+        const card = document.createElement("section");
+        card.className = "section-card";
+
+        const heading = document.createElement("h2");
+        heading.textContent = section.title;
+        card.appendChild(heading);
+
+        (section.paragraphs || []).forEach(text => {
+          const p = document.createElement("p");
+          p.textContent = text;
+          card.appendChild(p);
+        });
+
+        if (section.bullets && section.bullets.length) {
+          const ul = document.createElement("ul");
+          ul.className = "section-list";
+          section.bullets.forEach(item => {
+            const li = document.createElement("li");
+            li.textContent = item;
+            ul.appendChild(li);
+          });
+          card.appendChild(ul);
+        }
+
+        (section.afterParagraphs || []).forEach(text => {
+          const p = document.createElement("p");
+          p.textContent = text;
+          card.appendChild(p);
+        });
+
+        if (section.isContact) {
+          const box = document.createElement("div");
+          box.className = "contact-box";
+
+          const appRow = document.createElement("div");
+          appRow.className = "contact-row";
+          const appLbl = document.createElement("span");
+          appLbl.className = "contact-label";
+          appLbl.textContent = data.contactLabels.app;
+          const appVal = document.createElement("span");
+          appVal.className = "contact-value";
+          appVal.textContent = data.metaAppValue;
+          appRow.appendChild(appLbl);
+          appRow.appendChild(appVal);
+
+          const devRow = document.createElement("div");
+          devRow.className = "contact-row";
+          const devLbl = document.createElement("span");
+          devLbl.className = "contact-label";
+          devLbl.textContent = data.contactLabels.dev;
+          const devVal = document.createElement("span");
+          devVal.className = "contact-value";
+          devVal.textContent = DEV_NAME;
+          devRow.appendChild(devLbl);
+          devRow.appendChild(devVal);
+
+          const emailRow = document.createElement("div");
+          emailRow.className = "contact-row";
+          const emailLbl = document.createElement("span");
+          emailLbl.className = "contact-label";
+          emailLbl.textContent = data.contactLabels.email;
+          const emailVal = document.createElement("span");
+          emailVal.className = "contact-value";
+          const link = document.createElement("a");
+          link.href = "mailto:" + APP_EMAIL;
+          link.textContent = APP_EMAIL;
+          emailVal.appendChild(link);
+          emailRow.appendChild(emailLbl);
+          emailRow.appendChild(emailVal);
+
+          box.appendChild(appRow);
+          box.appendChild(devRow);
+          box.appendChild(emailRow);
+          card.appendChild(box);
+        }
+
+        container.appendChild(card);
+      });
+
+      document.querySelectorAll(".lang-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
+      });
+
+      try {
+        localStorage.setItem("divya_privacy_lang", lang);
+      } catch (e) {}
+    }
+
+    (function init() {
+      let saved = "hi";
+      try {
+        saved = localStorage.getItem("divya_privacy_lang") || "hi";
+      } catch (e) {}
+      if (!POLICY_DATA[saved]) saved = "hi";
+      setLanguage(saved);
+    })();
+  </script>
+</body>
+</html>
